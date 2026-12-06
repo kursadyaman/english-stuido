@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kürşad Yaman | English Studio — Çocuk ve Gençler İçin Etkileşimli İngilizce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Nunito', 'sans-serif'],
+                        body: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            900: '#312e81',
+                        },
+                        accent: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        },
+                        mint: {
+                            50: '#ecfdf5',
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, h4, .font-display { font-family: 'Nunito', sans-serif; }
+        .blob-bg {
+            background-image: radial-gradient(circle at 15% 20%, rgba(99, 102, 241, 0.08) 0%, transparent 45%),
+                              radial-gradient(circle at 85% 30%, rgba(245, 158, 11, 0.1) 0%, transparent 45%),
+                              radial-gradient(circle at 50% 80%, rgba(16, 185, 129, 0.08) 0%, transparent 50%);
+        }
+        .tab-active {
+            background-color: #4f46e5;
+            color: white;
+            box-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.4);
+            transform: translateY(-2px);
+        }
+        .tab-inactive {
+            background-color: white;
+            color: #475569;
+            border: 1px solid #e2e8f0;
+        }
+        .tab-inactive:hover {
+            border-color: #cbd5e1;
+            background-color: #f8fafc;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Üst Duyuru Bandı -->
+    <div class="bg-gradient-to-r from-brand-700 via-brand-600 to-indigo-600 text-white text-center py-2.5 px-4 text-xs sm:text-sm font-medium tracking-wide">
+        🎉 Yeni Dönem Kayıtları Başladı! İlk Tanışma & Seviye Belirleme <span class="underline decoration-accent-400 decoration-2 font-bold">Demo Dersimiz Tamamen Ücretsizdir.</span>
+    </div>
+
+    <!-- Navigasyon -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-brand-600 to-indigo-500 text-white flex items-center justify-center font-display font-black text-xl shadow-md shadow-brand-500/20 group-hover:scale-105 transition-transform">
+                    KY
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-lg sm:text-xl text-slate-900 tracking-tight block leading-none">Kürşad Yaman</span>
+                    <span class="text-[11px] font-bold text-brand-600 tracking-widest block mt-0.5">ENGLISH STUDIO</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#yas-gruplari" class="hover:text-brand-600 transition-colors">Yaş Grupları</a>
+                <a href="#metodoloji" class="hover:text-brand-600 transition-colors">Eğitim Metodumuz</a>
+                <a href="#etkilesim" class="hover:text-brand-600 transition-colors">Online Alıştırmalar</a>
+            </nav>
+
+            <a href="#" data-wa-msg="Merhaba Kürşad Hocam, ücretsiz İngilizce demo dersi hakkında bilgi almak istiyorum." class="wa-direct-btn inline-flex items-center gap-2 bg-accent-500 hover:bg-amber-600 text-slate-950 font-display font-extrabold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full shadow-md shadow-amber-500/20 transition-all active:scale-95">
+                <span>Ücretsiz Demo Al</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section class="blob-bg pt-10 pb-16 sm:pt-16 sm:pb-24 px-4 sm:px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+            <div class="lg:col-span-7 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-100 shadow-sm text-brand-700 text-xs sm:text-sm font-bold mb-6">
+                    <span class="flex h-2 w-2 rounded-full bg-mint-500 animate-ping"></span>
+                    <span>4 - 18 Yaş Arası Çocuk ve Gençlere Özel Program</span>
+                </div>
+
+                <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-[54px] text-slate-900 leading-[1.15] tracking-tight mb-6">
+                    İngilizceyi Ezberletmiyor, <br class="hidden sm:inline">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-500 to-mint-600">Konuşturarak Sevdiriyoruz!</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                    Evrensel dil öğretim metotlarını yeni nesil etkileşimli dijital araçlarla birleştiriyoruz. Oyunlar, canlı konuşma pratikleri ve ders dışı online alıştırmalarla çocuğunuz İngilizceyi doğal bir iletişim aracı olarak kullanmayı öğrenir.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                    <a href="#" data-wa-msg="Merhaba Kürşad Hocam, çocuğum için ücretsiz demo dersi planlamak istiyorum." class="wa-direct-btn w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-600 hover:bg-brand-700 text-white font-display font-extrabold text-base px-7 py-4 rounded-2xl shadow-xl shadow-brand-600/25 transition-all hover:-translate-y-0.5">
+                        <span>Ücretsiz Demo Dersi Planla</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </a>
+                    <a href="#yas-gruplari" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-display font-bold text-base px-6 py-4 rounded-2xl transition-colors">
+                        <span>Yaş Gruplarını İncele</span>
+                    </a>
+                </div>
+
+                <!-- Güven Rozetleri -->
+                <div class="mt-9 pt-7 border-t border-slate-200/80 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0 text-left">
+                    <div>
+                        <div class="font-display font-black text-xl sm:text-2xl text-slate-900">%100</div>
+                        <div class="text-xs text-slate-500 font-medium">Konuşma Odaklı Akış</div>
+                    </div>
+                    <div>
+                        <div class="font-display font-black text-xl sm:text-2xl text-brand-600">4–18 Yaş</div>
+                        <div class="text-xs text-slate-500 font-medium">Seviyeye Özel Müfredat</div>
+                    </div>
+                    <div>
+                        <div class="font-display font-black text-xl sm:text-2xl text-mint-600">Ücretsiz</div>
+                        <div class="text-xs text-slate-500 font-medium">İlk Tanışma & Demo Dersi</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sağ Görsel Kart -->
+            <div class="lg:col-span-5">
+                <div class="relative bg-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/70 border border-slate-100">
+                    <div class="absolute -top-4 -right-3 bg-accent-400 text-slate-950 font-display font-black text-xs px-4 py-1.5 rounded-full shadow-md rotate-3">
+                        🎁 İlk Ders Ücretsiz!
+                    </div>
+                    
+                    <h3 class="font-display font-extrabold text-xl text-slate-900 mb-4 flex items-center gap-2">
+                        <span class="text-2xl">🚀</span> Bir Dersimiz Nasıl Geçer?
+                    </h3>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-indigo-50/70 border border-indigo-100/80">
+                            <div class="w-9 h-9 rounded-xl bg-brand-600 text-white font-display font-bold flex items-center justify-center shrink-0 text-sm">1</div>
+                            <div>
+                                <h4 class="font-display font-bold text-slate-900 text-sm">Sıcak Başlangıç & Konuşma Isınması</h4>
+                                <p class="text-xs text-slate-600 mt-0.5">Günlük yaşamdan sohbetler ve kelime oyunlarıyla derse İngilizce düşünerek giriş yaparız.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-amber-50/70 border border-amber-100/80">
+                            <div class="w-9 h-9 rounded-xl bg-accent-500 text-slate-950 font-display font-bold flex items-center justify-center shrink-0 text-sm">2</div>
+                            <div>
+                                <h4 class="font-display font-bold text-slate-900 text-sm">Etkileşimli Keşif & Hikayeleştirme</h4>
+                                <p class="text-xs text-slate-600 mt-0.5">Yaş grubuna uygun görseller, videolar, rol yapma (role-play) ve aktif diyaloglarla konuyu işleriz.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-100/80">
+                            <div class="w-9 h-9 rounded-xl bg-mint-600 text-white font-display font-bold flex items-center justify-center shrink-0 text-sm">3</div>
+                            <div>
+                                <h4 class="font-display font-bold text-slate-900 text-sm">Online Alıştırma & Evde Pekiştirme</h4>
+                                <p class="text-xs text-slate-600 mt-0.5">Ders sonunda öğrenciye özel interaktif dijital oyunlar ve mini sesli görevler paylaşılır.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yaş Gruplarına Göre Eğitim Yolu -->
+    <section id="yas-gruplari" class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-t border-slate-100">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-600 font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider">Yaşa Özel Müfredat Yolculuğu</span>
+                <h2 class="font-display font-black text-2xl sm:text-4xl text-slate-900 mt-2 mb-4">
+                    Çocuğunuzun Yaşına Uygun Eğitim Programını Seçin
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Her yaş döneminin bilişsel gelişimi ve ilgi alanları farklıdır. Aşağıdaki sekmelere dokunarak yaş grubuna özel işlenen konuları ve eğitim yolumuzu inceleyebilirsiniz.
+                </p>
+            </div>
+
+            <!-- Yaş Grubu Sekmeleri (Mobil Dostu) -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-10" id="age-tabs">
+                <button onclick="selectAgeGroup('early')" id="tab-early" class="tab-active cursor-pointer rounded-2xl p-4 text-left transition-all duration-200">
+                    <div class="text-2xl mb-1.5">🧸</div>
+                    <div class="font-display font-extrabold text-sm sm:text-base">7 Yaş Altı (4–6 Yaş)</div>
+                    <div class="text-xs opacity-85 mt-0.5">Oyun & Kulak Dolgunluğu</div>
+                </button>
+
+                <button onclick="selectAgeGroup('primary')" id="tab-primary" class="tab-inactive cursor-pointer rounded-2xl p-4 text-left transition-all duration-200">
+                    <div class="text-2xl mb-1.5">🎨</div>
+                    <div class="font-display font-extrabold text-sm sm:text-base">İlkokul (7–10 Yaş)</div>
+                    <div class="text-xs opacity-75 mt-0.5">Temel İletişim & Öz Güven</div>
+                </button>
+
+                <button onclick="selectAgeGroup('middle')" id="tab-middle" class="tab-inactive cursor-pointer rounded-2xl p-4 text-left transition-all duration-200">
+                    <div class="text-2xl mb-1.5">🧭</div>
+                    <div class="font-display font-extrabold text-sm sm:text-base">Ortaokul (11–14 Yaş)</div>
+                    <div class="text-xs opacity-75 mt-0.5">Akıcı Konuşma & Proje</div>
+                </button>
+
+                <button onclick="selectAgeGroup('high')" id="tab-high" class="tab-inactive cursor-pointer rounded-2xl p-4 text-left transition-all duration-200">
+                    <div class="text-2xl mb-1.5">🎓</div>
+                    <div class="font-display font-extrabold text-sm sm:text-base">Lise (15–18 Yaş)</div>
+                    <div class="text-xs opacity-75 mt-0.5">Kendini İfade & Küresel Vizyon</div>
+                </button>
+            </div>
+
+            <!-- Dinamik İçerik Alanı -->
+            <div id="age-content-card" class="bg-slate-50 rounded-3xl border border-slate-200/80 p-6 sm:p-10 transition-all">
+                <!-- JavaScript ile doldurulacak -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodoloji ve Yaklaşımlarımız -->
+    <section id="metodoloji" class="py-16 sm:py-24 px-4 sm:px-6 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-accent-400 font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider">Neden Farklıyız?</span>
+                <h2 class="font-display font-black text-2xl sm:text-4xl mt-2 mb-4">
+                    Evrensel Metotlar + Yeni Nesil Etkileşimli Yaklaşımlar
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Klasik tahta-defter ezberciliğini geride bırakıyoruz. Dünyada kabul görmüş dil edinim yöntemlerini modern teknolojilerle harmanlıyoruz.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Kart 1 -->
+                <div class="bg-slate-800/80 border border-slate-700/80 rounded-3xl p-6 sm:p-7 hover:border-brand-500 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-500/20 text-brand-400 flex items-center justify-center text-2xl mb-5">🗣️</div>
+                    <h3 class="font-display font-extrabold text-xl mb-2.5">Konuşma Merkezli Eğitim</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Dil bilgisi kurallarına boğulmadan, ilk dersten itibaren yaşa uygun sorular, diyaloglar ve senaryolarla aktif konuşma pratiği merkeze alınır.
+                    </p>
+                </div>
+
+                <!-- Kart 2 -->
+                <div class="bg-slate-800/80 border border-slate-700/80 rounded-3xl p-6 sm:p-7 hover:border-accent-400 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/20 text-accent-400 flex items-center justify-center text-2xl mb-5">🌍</div>
+                    <h3 class="font-display font-extrabold text-xl mb-2.5">Evrensel & Güncel Metotlar</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        TPR (Fiziksel Tepki Yöntemi), Communicative Approach (İletişimsel Yaklaşım) ve CLIL (İçerik Temelli Öğrenme) gibi bilimsel yöntemler bir arada kullanılır.
+                    </p>
+                </div>
+
+                <!-- Kart 3 -->
+                <div class="bg-slate-800/80 border border-slate-700/80 rounded-3xl p-6 sm:p-7 hover:border-mint-500 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl mb-5">🎮</div>
+                    <h3 class="font-display font-extrabold text-xl mb-2.5">Oyunlaştırma & Online Alıştırmalar</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Ders içinde ve ders sonrasında kullanılabilen etkileşimli dijital quizler, kelime eşleştirme oyunları ve sesli alıştırmalarla öğrenme kalıcı hale getirilir.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İnteraktif Mini Örnek Alıştırma Önizlemesi -->
+    <section id="etkilesim" class="py-16 sm:py-24 px-4 sm:px-6 bg-indigo-50/60">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-xl shadow-indigo-100/80 border border-indigo-100 p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6">
+                    <span class="inline-block px-3 py-1 rounded-full bg-mint-50 text-mint-600 font-display font-extrabold text-xs mb-3">
+                        Etkileşimli Öğrenme Deneyimi
+                    </span>
+                    <h2 class="font-display font-black text-2xl sm:text-3xl text-slate-900 mb-4">
+                        Ders Sonrasında da Süren Online Alıştırmalar
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-5">
+                        Öğrencilerimiz sadece ders saatinde değil, hafta boyunca telefon veya bilgisayardan kolayca açabilecekleri renkli ve eğlenceli online alıştırmalarla pratik yapar.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-700 font-medium">
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-mint-600 font-bold">✓</span> Görsel ve işitsel hafızayı güçlendiren mini oyunlar
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-mint-600 font-bold">✓</span> Anında geri bildirim veren etkileşimli kartlar
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-mint-600 font-bold">✓</span> Veliler için düzenli gelişim ve katılım bilgilendirmesi
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mini İnteraktif Demo Kutusu -->
+                <div class="lg:col-span-6 bg-slate-900 text-white rounded-2xl p-6 shadow-inner">
+                    <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-3 border-b border-slate-800">
+                        <span>Örnek Mini Alıştırma (7 Yaş Altı & İlkokul)</span>
+                        <span class="text-accent-400 font-bold">Canlı Dene 👇</span>
+                    </div>
+                    <div class="text-center py-3">
+                        <div class="text-5xl mb-3" id="quiz-emoji">🦁</div>
+                        <p class="font-display font-bold text-lg mb-4" id="quiz-question">"Ben aslanım" İngilizce nasıl söylenir?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="quiz-options">
+                            <button onclick="checkDemoAnswer(this, false)" class="quiz-btn bg-slate-800 hover:bg-slate-700 border border-slate-700 py-3 px-4 rounded-xl text-sm font-semibold transition-all">
+                                I am a tiger 🐯
+                            </button>
+                            <button onclick="checkDemoAnswer(this, true)" class="quiz-btn bg-slate-800 hover:bg-slate-700 border border-slate-700 py-3 px-4 rounded-xl text-sm font-semibold transition-all">
+                                I am a lion 🦁
+                            </button>
+                        </div>
+                        <p id="quiz-feedback" class="text-xs font-bold mt-4 h-5 text-emerald-400"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ücretsiz Demo & İletişim Bölümü -->
+    <section id="demo-talep" class="py-16 sm:py-24 px-4 sm:px-6 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-gradient-to-br from-brand-600 via-brand-700 to-indigo-900 rounded-3xl p-7 sm:p-12 text-white shadow-2xl shadow-brand-600/30 relative overflow-hidden">
+                <div class="relative z-10 text-center max-w-2xl mx-auto mb-8">
+                    <span class="inline-block bg-accent-400 text-slate-950 font-display font-black text-xs px-3.5 py-1 rounded-full uppercase tracking-wider mb-3">
+                        Hiçbir Ücret Yok
+                    </span>
+                    <h2 class="font-display font-black text-2xl sm:text-4xl mb-3">
+                        Ücretsiz Demo Dersimizi Hemen Planlayalım
+                    </h2>
+                    <p class="text-indigo-100 text-sm sm:text-base">
+                        Çocuğunuzun seviyesini ve ilgi alanlarını birlikte tanıyalım, metodumuzu birebir deneyimleyin. Aşağıdaki formu doldurun veya tek tıkla WhatsApp'tan ulaşın.
+                    </p>
+                </div>
+
+                <form onsubmit="sendWhatsAppDemo(event)" class="relative z-10 grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+                    <div>
+                        <label class="block text-xs font-bold text-indigo-200 mb-1.5">Veli Adı Soyadı</label>
+                        <input type="text" id="parentName" required placeholder="Örn: Ayşe Yılmaz" class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-indigo-200/60 text-sm focus:outline-none focus:border-accent-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-indigo-200 mb-1.5">Çocuğun Yaşı / Grubu</label>
+                        <select id="childAge" class="w-full px-4 py-3.5 rounded-xl bg-indigo-950/80 border border-white/20 text-white text-sm focus:outline-none focus:border-accent-400">
+                            <option value="7 Yaş Altı (4-6 Yaş)">7 Yaş Altı (4–6 Yaş)</option>
+                            <option value="İlkokul (7-10 Yaş)">İlkokul (7–10 Yaş)</option>
+                            <option value="Ortaokul (11-14 Yaş)">Ortaokul (11–14 Yaş)</option>
+                            <option value="Lise (15-18 Yaş)">Lise (15–18 Yaş)</option>
+                        </select>
+                    </div>
+                    <div class="flex items-end">
+                        <button type="submit" class="w-full bg-accent-400 hover:bg-amber-300 text-slate-950 font-display font-black text-sm sm:text-base py-3.5 px-6 rounded-xl shadow-lg transition-all cursor-pointer active:scale-95">
+                            WhatsApp'tan Demo İste →
+                        </button>
+                    </div>
+                </form>
+
+                <div class="relative z-10 text-center mt-6 pt-5 border-t border-white/15">
+                    <a href="#" data-wa-msg="Merhaba Kürşad Hocam, afişinizdeki QR kod üzerinden ulaşıyorum. Ücretsiz demo dersi hakkında bilgi alabilir miyim?" class="wa-direct-btn inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-white hover:text-accent-400 transition-colors">
+                        <span>💬 Form doldurmadan direkt WhatsApp sohbeti başlatmak için dokunun</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 border-t border-slate-200 py-8 px-4 text-center text-xs sm:text-sm text-slate-500">
+        <p class="font-display font-bold text-slate-700 mb-1">Kürşad Yaman | English Studio — Çocuk ve Gençler İçin Etkileşimli İngilizce</p>
+        <p>Konuşma Odaklı • Yaş Grubuna Özel Müfredat • Online Destekli Eğitim</p>
+    </footer>
+
+    <!-- Veri ve Etkileşim Scripti -->
+    <script>
+        // Eğitmen WhatsApp Numarası
+        const TEACHER_PHONE = "905344796658";
+
+        function getWhatsAppUrl(message) {
+            return `https://wa.me/${TEACHER_PHONE}?text=${encodeURIComponent(message)}`;
+        }
+
+        // Sayfadaki tüm direkt WhatsApp butonlarını otomatik bağla
+        function initWhatsAppLinks() {
+            document.querySelectorAll('.wa-direct-btn').forEach(btn => {
+                const msg = btn.getAttribute('data-wa-msg') || "Merhaba Kürşad Hocam, ücretsiz İngilizce demo dersi hakkında bilgi almak istiyorum.";
+                btn.href = getWhatsAppUrl(msg);
+                btn.target = "_blank";
+                btn.rel = "noopener noreferrer";
+            });
+        }
+
+        const ageGroups = {
+            early: {
+                badge: "7 Yaş Altı (4 – 6 Yaş) • Okul Öncesi Dönem",
+                title: "Oyun, Şarkı ve Hareketle Doğal Dil Edinimi",
+                summary: "7 yaş altı çocuklarda okuma-yazma baskısı olmadan, tıpkı ana dillerini öğrendikleri gibi duyarak, taklit ederek ve oyun oynayarak İngilizceye kulak dolgunluğu ve konuşma cesareti kazandırıyoruz.",
+                topics: [
+                    "Renkler, sayılar, hayvanlar ve doğa temaları",
+                    "Duygular, aile üyeleri ve günlük rutin ifadeleri",
+                    "Basit selamlaşma ve kendini tanıtma kalıpları (I like..., I can...)",
+                    "Ritim, tekerleme (chant) ve hikaye canlandırmaları"
+                ],
+                path: [
+                    "TPR (Fiziksel Tepki) metoduyla hareket ederek kelime öğrenme",
+                    "Kısa, dikkat süresine uygun 25-30 dakikalık dinamik etkinlikler",
+                    "Görsel kartlar, kuklalar ve sesli dijital mini oyunlar"
+                ],
+                outcome: "Çocuk İngilizceyi bir 'ders' olarak değil, keyifli bir oyun dili olarak benimser; temel kelimeleri ve basit cümleleri çekinmeden telaffuz eder."
+            },
+            primary: {
+                badge: "İlkokul Grubu (7 – 10 Yaş)",
+                title: "Temel İletişim Becerileri ve Konuşma Öz Güveni",
+                summary: "Okuma ve yazma becerilerinin gelişmeye başladığı bu dönemde; görsel hikayeler, soru-cevap oyunları ve günlük yaşam senaryolarıyla aktif cümle kurma alışkanlığı kazandırıyoruz.",
+                topics: [
+                    "Günlük yaşam, okul hayatı, hobiler ve yiyecek-içecekler",
+                    "Zaman kavramları, hava durumu, şehir ve yön tarifleri",
+                    "Temel soru kalıpları ile karşılıklı mini diyaloglar",
+                    "Fonik (Phonics) destekli doğru telaffuz ve okuma başlangıcı"
+                ],
+                path: [
+                    "Her derste %60'ın üzerinde aktif öğrenci konuşma süresi",
+                    "Etkileşimli dijital hikaye kitapları ve rol yapma oyunları",
+                    "Haftalık online kelime ve dinleme pekiştirme görevleri"
+                ],
+                outcome: "Öğrenci kalıp ezberlemek yerine kendi cümlelerini kurmaya başlar; okul derslerinde de yüksek öz güvenle öne çıkar."
+            },
+            middle: {
+                badge: "Ortaokul Grubu (11 – 14 Yaş)",
+                title: "Akıcı Konuşma, Proje Üretimi ve Aktif Kullanım",
+                summary: "Soyut düşünme becerisinin geliştiği ortaokul çağında; gençlerin ilgi duyduğu teknoloji, spor, müzik ve kültür temaları üzerinden akıcı konuşma ve dinleme becerilerini geliştiriyoruz.",
+                topics: [
+                    "Geçmiş, şimdiki ve gelecek zamanların doğal diyaloglarda kullanımı",
+                    "Fikir beyan etme, tartışma ve sunum yapma pratikleri",
+                    "Seyahat, kültürler, bilim ve güncel gençlik temaları",
+                    "Dinlediğini anlama ve doğal günlük deyimler"
+                ],
+                path: [
+                    "Görev ve proje temelli (Task-Based) etkileşimli ders akışı",
+                    "Gerçek hayat senaryolarıyla spontane konuşma egzersizleri",
+                    "Etkileşimli online quizler ve seviye takip alıştırmaları"
+                ],
+                outcome: "Dil bilgisi kurallarını konuşma içinde doğal biçimde uygulayabilen, kendini İngilizce olarak rahatça ifade eden bireyler yetişir."
+            },
+            high: {
+                badge: "Lise Grubu (15 – 18 Yaş)",
+                title: "Kendini Özgürce İfade Etme ve Küresel İletişim",
+                summary: "Lise öğrencileriyle ezberci sınav kalıplarının ötesine geçerek; üniversite hayatına, yurt dışı fırsatlarına ve küresel iletişime hazırlayan akıcı bir İngilizce pratiği yürütüyoruz.",
+                topics: [
+                    "Güncel dünya olayları, kariyer, sanat ve sosyal konular üzerine sohbetler",
+                    "İleri düzey kendini ifade etme, ikna ve münazara becerileri",
+                    "Akıcı dinleme, telaffuz inceltme ve doğal konuşma hızı",
+                    "Akademik ve günlük yazışma/sunum temelleri"
+                ],
+                path: [
+                    "Tamamen İngilizce yürütülen tartışma ve analiz odaklı oturumlar",
+                    "İlgi alanlarına göre kişiselleştirilmiş video, podcast ve okuma içerikleri",
+                    "Online alıştırma platformlarıyla kelime ve yapı zenginleştirme"
+                ],
+                outcome: "18 yaşına gelmeden İngilizceyi akıcı şekilde konuşabilen, uluslararası ortamlarda kendini öz güvenle ifade edebilen bir yetkinlik kazanılır."
+            }
+        };
+
+        function selectAgeGroup(key) {
+            // Sekme stillerini güncelle
+            ['early', 'primary', 'middle', 'high'].forEach(item => {
+                const btn = document.getElementById(`tab-${item}`);
+                if (item === key) {
+                    btn.classList.remove('tab-inactive');
+                    btn.classList.add('tab-active');
+                } else {
+                    btn.classList.remove('tab-active');
+                    btn.classList.add('tab-inactive');
+                }
+            });
+
+            const data = ageGroups[key];
+            const waText = `Merhaba Kürşad Hocam, ${data.badge} grubundaki çocuğum için ücretsiz İngilizce demo dersi hakkında bilgi almak istiyorum.`;
+            const waLink = getWhatsAppUrl(waText);
+
+            const container = document.getElementById('age-content-card');
+            container.innerHTML = `
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-7">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-100 text-brand-700 font-display font-extrabold text-xs mb-3">
+                            ${data.badge}
+                        </span>
+                        <h3 class="font-display font-black text-2xl sm:text-3xl text-slate-900 mb-3">
+                            ${data.title}
+                        </h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            ${data.summary}
+                        </p>
+
+                        <h4 class="font-display font-extrabold text-sm uppercase tracking-wider text-slate-800 mb-3">
+                            📚 Örnek İşlenen Konular
+                        </h4>
+                        <ul class="grid sm:grid-cols-2 gap-2.5 mb-6">
+                            ${data.topics.map(t => `
+                                <li class="flex items-start gap-2 bg-white p-3 rounded-xl border border-slate-200/70 text-xs sm:text-sm text-slate-700 font-medium">
+                                    <span class="text-brand-600 font-bold mt-0.5">•</span>
+                                    <span>${t}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm">
+                        <h4 class="font-display font-extrabold text-base text-slate-900 mb-3 flex items-center gap-2">
+                            <span>🛤️</span> Nasıl Bir Eğitim Yolu İzliyoruz?
+                        </h4>
+                        <ul class="space-y-3 mb-6">
+                            ${data.path.map(p => `
+                                <li class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-600">
+                                    <span class="w-5 h-5 rounded-full bg-mint-50 text-mint-600 font-bold flex items-center justify-center shrink-0 text-xs mt-0.5">✓</span>
+                                    <span>${p}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+
+                        <div class="p-4 rounded-xl bg-amber-50/80 border border-amber-200/70 mb-5">
+                            <div class="font-display font-extrabold text-xs text-amber-900 uppercase mb-1">🎯 Hedeflenen Kazanım</div>
+                            <p class="text-xs sm:text-sm text-amber-950/90 leading-relaxed">${data.outcome}</p>
+                        </div>
+
+                        <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brand-600 hover:bg-brand-700 text-white font-display font-extrabold text-sm py-3.5 px-5 rounded-xl transition-colors shadow-md shadow-brand-600/20">
+                            Bu Yaş Grubu İçin Ücretsiz Demo Al →
+                        </a>
+                    </div>
+                </div>
+            `;
+        }
+
+        function checkDemoAnswer(btn, isCorrect) {
+            const feedback = document.getElementById('quiz-feedback');
+            document.querySelectorAll('.quiz-btn').forEach(b => {
+                b.classList.remove('border-emerald-500', 'bg-emerald-950', 'border-rose-500', 'bg-rose-950');
+            });
+
+            if (isCorrect) {
+                btn.classList.add('border-emerald-500', 'bg-emerald-950');
+                feedback.className = "text-xs font-bold mt-4 h-5 text-emerald-400";
+                feedback.textContent = "🎉 Harika! 'I am a lion' doğru cevap!";
+            } else {
+                btn.classList.add('border-rose-500', 'bg-rose-950');
+                feedback.className = "text-xs font-bold mt-4 h-5 text-amber-400";
+                feedback.textContent = "💡 'Tiger' kaplan demek, diğer seçeneği dene!";
+            }
+        }
+
+        function sendWhatsAppDemo(e) {
+            e.preventDefault();
+            const name = document.getElementById('parentName').value.trim();
+            const age = document.getElementById('childAge').value;
+            const message = `Merhaba Kürşad Hocam, ben ${name}. ${age} grubundaki çocuğum için ücretsiz İngilizce demo dersi planlamak istiyorum.`;
+            window.open(getWhatsAppUrl(message), '_blank');
+        }
+
+        // Sayfa açıldığında varsayılan olarak 7 yaş altını göster ve WhatsApp linklerini bağla
+        selectAgeGroup('early');
+        initWhatsAppLinks();
+    </script>
+</body>
+</html>
